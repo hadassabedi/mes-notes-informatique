@@ -2,6 +2,7 @@
 
 Salut! Moi c'est Hadassa, je reside en Côte D'Ivoire. Je fais actuellement mes premiers pas sur Github afin de découvrir cet univers, apprendre à utiliser la plateforme et pregressivement, développer mes competences.
 J'aborderai aujourd'hui quelques termes importants que j'ai étudiés au cours de ces deux dernières semaines.
+Ces termes concernent notamment l'ordinateur et internet.
 
 L'ordinateur: C'est une machine qui reçoit des informations, les traite en suivant des instructions précises, puis produit un résultat. Ces instructions forment un programme. Il est fait de composants matériels ( c'est-à-dire ce qu'on peux toucher comme l'écran et le clavier) et logiciels ( entre autres les applications; le navigateur )?L'ordinateur ne réfléchie pas. Il exécute juste les instructions qu'on lui donne.
 
